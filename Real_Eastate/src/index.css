@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+
+
+
+* {
+
+  font-family: "Funnel Sans", sans-serif;
+}
